@@ -13,3 +13,5 @@ Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK.
 * AI for manipulation
 * Agri-Food manipulation 
 
+# Projects at IML
+You will find a list of projects at IML [here](https://github.com/imanlab/iml_wiki/wiki/IML-Project)
