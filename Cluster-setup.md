@@ -1,11 +1,10 @@
 # Steps to setup the cluster
-=====================================
 
 Guide on how to use LCAS/CLAS cluster
 
    1- Ask Harit to create an account.
    
-   2- Make a UoL lincoln VPN by marc's repo "https://github.com/marc-hanheide/openconnect_cookie_extractor"
+   2- Make a UoL lincoln VPN by this repository "https://github.com/marc-hanheide/openconnect_cookie_extractor"
 
    3- open "remote.lincoln.ac.uk" by google chrome and log in
 
@@ -21,13 +20,13 @@ Guide on how to use LCAS/CLAS cluster
    
    7- To access the file system in Ubuntu file system click on connect to server and type "sftp://username@lch01/home/username" to get connected.
 
-   8- To connect in the terminal type: 
+   8- To connect in the terminal use: 
    
          > ssh username@10.5.39.159
    
-   and enter pasword.
+   and enter password.
 
-   9- To submit a job use "sbatch fileName.sh" in the terminal. The .sh script to run script.py looks like:
+   9- Slurm is used to resource allocation. To submit a job use "sbatch fileName.sh" in the terminal. The .sh script to run script.py looks like:
          
          #!/bin/bash
          # file submit.sh
