@@ -1,5 +1,4 @@
 # Steps to setup the cluster
-**Cluster**
 =====================================
 
 Guide on how to use LCAS/CLAS cluster
