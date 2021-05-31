@@ -16,6 +16,8 @@ Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK.
 # Projects at IML
 You will find a list of projects at IML [here](https://github.com/imanlab/iml_wiki/wiki/IML-Project). 
 
+The IML weekly talk will be listed [here](https://github.com/imanlab/iml_wiki/wiki/IML-Talks-and-video)
+
 # IML group and One-on-One meetings:
 You can find relevant information for the IML meetings [here](https://github.com/imanlab/iml_wiki/wiki/IML-team-members). 
 
