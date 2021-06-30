@@ -1,17 +1,22 @@
 # Welcome to the Intelligent Manipulation Lab wiki!
 
-Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK. 
+Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](http://intmanlab.com)
 
 ## Topics of interest in IML include but not limited to: 
-* Robotic grasping
-* Manipulation movements planning
-* Manipulation movements control 
+* Robotic grasping and manipulation
+  * Grasp synthesising
+  * Manipulation movements planning
+  * Manipulation movements control 
+  * Mobile manipulation 
 * Teleoperation 
-* Haptic
+  * Haptic
 * Tactile sensing
-* Mobile manipulation 
-* AI for manipulation
+
+* AI models for manipulation
 * Agri-Food manipulation 
+  * selective harvesting 
+  * robotic manipulation for crop care
+  * robotic manipulation monitoring
 
 # Projects at IML
 You will find a list of projects at IML [here](https://github.com/imanlab/iml_wiki/wiki/IML-Project). 
