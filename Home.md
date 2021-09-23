@@ -1,8 +1,10 @@
 # Welcome to the Intelligent Manipulation Lab wiki!
 
-Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](http://intmanlab.com)
+Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
-## List of IML members is [HERE](https://github.com/imanlab/iml_wiki/wiki/IML-Team).
+## IML members
+
+A list of all IML team members can be found [here](https://github.com/imanlab/iml_wiki/wiki/IML-Team).
 
 ## Topics of interest in IML include but not limited to: 
 * Robotic grasping and manipulation
@@ -21,14 +23,19 @@ Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK sinc
   * robotic manipulation monitoring
 
 # Projects at IML
-You will find a list of projects at IML [here](https://github.com/imanlab/iml_wiki/wiki/IML-Project). 
+You will find a list of projects at IML [here](https://intmanlab.com/projects/index.html). 
 
-The IML weekly talk will be listed [here](https://github.com/imanlab/iml_wiki/wiki/IML-Talks-and-video)
+The IML weekly talk will be listed [here](/IML-Talks-and-video)
 
 L-CAS cluster [wiki](https://github.com/LCAS/Cluster_wiki)
 
-# IML group and One-on-One meetings:
+# Other
+
+## IML meetings 
 You can find relevant information for the IML meetings [here](https://github.com/imanlab/iml_wiki/wiki/IML-team-members). 
 
-# Misc
+## Managing a GitHub organization
 You can find more information about accessing the imanlab github repo. You can read about it at https://help.github.com/en/github/setting-up-and-managing-organizations-and-teams/about-teams
+
+## IML website documentation
+The documentation of the IML website (how to edit content, create pages, manage the domain...) can be found in the [imanlab/imanlab.github.io wiki page](https://github.com/imanlab/imanlab.github.io/wiki)
