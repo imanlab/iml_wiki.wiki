@@ -1,6 +1,6 @@
 # Welcome to the Intelligent Manipulation Lab wiki!
 
-Intelligent Manipulation Lab (IML) resides in the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
+Intelligent Manipulation Lab (IML) resides at the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
 ## IML members
 
@@ -28,6 +28,8 @@ You will find a list of projects at IML [here](https://intmanlab.com/projects/in
 The IML weekly talk will be listed [here](/IML-Talks-and-video)
 
 L-CAS cluster [wiki](https://github.com/LCAS/Cluster_wiki)
+## Girhub repositories
+Here you can find a list of IML [Github repositories](https://github.com/imanlab/iml_wiki/wiki/Repositories). Many of them are available to IML group member. 
 
 # Other
 
