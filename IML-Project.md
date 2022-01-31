@@ -6,7 +6,7 @@
 
 ### Projects of PhD students:
 #### Kiyanoush Nazari: Enhance manipulation using tactile enabled control 
- ** TAROS 2021 : [Action conditioned tactile predictive models] (https://github.com/imanlab/tac-prediction_WM)
+ ** TAROS 2021 : [Action conditioned tactile predictive models](https://github.com/imanlab/tac-prediction_WM)
 
 #### Willow Mandil: Robotic pushing for cluster (of strawberries) manipulation
- ** RSS2022 (submitted): [Action conditioned tactile predictive models] (https://github.com/imanlab/tac-prediction_WM)
+ ** RSS2022 (submitted): [Action conditioned tactile predictive models](https://github.com/imanlab/tac-prediction_WM)
