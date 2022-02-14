@@ -2,7 +2,7 @@
 
 Guide on how to use LCAS/CLAS cluster
 
-   1- Ask Harit to create an account.
+   1- Ask xxx to create an account.
    
    2- Make a UoL lincoln VPN by this repository "https://github.com/marc-hanheide/openconnect_cookie_extractor"
 
