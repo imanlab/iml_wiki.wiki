@@ -22,7 +22,7 @@ A list of all IML team members can be found [here](https://github.com/imanlab/im
   * robotic manipulation for crop care
   * robotic manipulation monitoring
 ## Important deadlines 
-Important Conference [deadlineswiki](https://github.com/imanlab/iml_wiki/wiki/Paper-Submission-Deadlines)
+Important Conference [deadlines](https://github.com/imanlab/iml_wiki/wiki/Paper-Submission-Deadlines)
 # Projects at IML
 You will find a list of projects at IML [here](https://intmanlab.com/projects/index.html). 
 
