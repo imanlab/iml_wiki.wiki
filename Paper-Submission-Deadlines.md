@@ -24,6 +24,10 @@
   *  Abstract Submission Deadline	Sep 29 '21 12:00 AM UTC
   *  Full Paper Submission Deadline	Oct 06 '21 12:00 AM UTC
 
+
+***
+
+
 ## Machine Leanring 
 * ICML ( International Conference on Machine Learning) `https://icml.cc/Conferences/2022/Dates` [LINK](https://icml.cc/Conferences/2022/Dates)
   *  Abstract Submission Deadline	Jan 20 '22 (Anywhere on Earth)
@@ -40,6 +44,9 @@
 * AAAI (AAAI Conference on Artificial Intelligence) `https://www.aaai.org/Conferences/conferences.php` [LINK](https://www.aaai.org/Conferences/conferences.php)
   *  Abstract Submission Deadline	Sep 30 due at 11:59 PM UTC-12
   *  Full Paper Submission Deadline	Sep 08 due at 12:00 AM UTC-12
+
+
+***
 
 # AI conference deadlines 
 * AI deadlines `http://aideadlin.es` [LINK](http://aideadlin.es/?sub=ML,CV,CG,NLP,RO,SP,DM)
