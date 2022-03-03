@@ -10,3 +10,7 @@
 
 #### Willow Mandil: Robotic pushing for cluster (of strawberries) manipulation
  ** RSS2022 (submitted): [Action conditioned tactile predictive models](https://github.com/imanlab/tac-prediction_WM)
+
+
+## Visitors 
+* [Visitors at IML](https://github.com/imanlab/iml_wiki/wiki/IML-Visitors)
