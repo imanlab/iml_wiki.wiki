@@ -43,3 +43,21 @@ You can find more information about accessing the imanlab github repo. You can r
 
 ## IML website documentation
 The documentation of the IML website (how to edit content, create pages, manage the domain...) can be found in the [imanlab/imanlab.github.io wiki page](https://github.com/imanlab/imanlab.github.io/wiki)
+
+
+Roles: 
+1 - GitHub (Arshad)
+
+2 - YouTube (Willow and IML WIKI/IML WIKI Internal)
+
+3 - Website (Arshad)
+
+4 - IML Weekly Meeting (Venkatesh)
+
+5 - hardware maintenance (Kiyanoush, Willow)
+
+6 - Inventory list and location (Mithun, Venkatesh)
+
+7 - New lab setup (Omer, Vishnu, Soran)
+
+8 - Cluster (Kiyanoush )
