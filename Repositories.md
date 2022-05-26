@@ -34,6 +34,19 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Thesis](https://www.overleaf.com/project/622e842983bffd25e5329325)
 * [Paper](https://www.overleaf.com/project/61080143634939b5306202ab)
 
+
+### Alessandra Tafuro (M.Sc. Politecnico di Milano -- Thesis)
+* [Strawberry Perception]()
+* [Deep ProMP]()
+* [Thesis]()
+* [Paper]()
+
+### Giorgio Bonvicini (M.Sc. Politecnico di Milano -- Thesis)
+* [Deep MP and Control]()
+* [Thesis]()
+* [Paper]()
+
+
 ## House Keeping
 ### IML website
 * [IML website](https://github.com/imanlab/imanlab.github.io)
