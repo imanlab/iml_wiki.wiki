@@ -27,6 +27,12 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Artemis deep MP](https://github.com/imanlab/artemis_deepromp)
 * [ARTEMIS Franka ROS](https://github.com/imanlab/artemis_franka_ros)
 
+## Students work
+### David Imbajoa Ruiz (M.Sc. in Uni. of Roma -- Thesis)
+* [Xela Sensor](https://github.com/imanlab/slipcontrol_de)
+* [RL for Slip avoidance](https://github.com/imanlab/rl-slipcontrol)
+* [Thesis](https://www.overleaf.com/project/622e842983bffd25e5329325)
+* [Paper](https://www.overleaf.com/project/61080143634939b5306202ab)
 
 ## House Keeping
 ### IML website
