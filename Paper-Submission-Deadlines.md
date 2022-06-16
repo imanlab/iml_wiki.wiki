@@ -78,6 +78,8 @@ Short | Conference | Deadline | Date | h5-index|
 |---|---|---|---|---|
 |CHI | ACM Conference on Human Factors in Computing Systems | xxx | 30. Apr-6. May | 101|
 |---|---|---|---|
+|IJCAI | Intern. /joint Conference on AI | 07 Jan | 01. July-6. July | 142|
+|---|---|---|---|
 
 ## Computer Vision
  * [THE COMPUTER VISION FOUNDATION](https://www.thecvf.com/)
