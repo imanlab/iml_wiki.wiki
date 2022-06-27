@@ -10,3 +10,6 @@
 ### Deep Learning tutorial
 
 [IML deep learning tutorial](https://github.com/imanlab/iml_dl_tutorial) contains a series of examples and tutorial materials to walk you through the basics and some advanced concepts and gives you hands-on experience with Deep Learning. 
+
+### Deep learning tutorial with pytorch 
+* [Repository](https://github.com/imanlab/tutorial_dl_pytorch)
