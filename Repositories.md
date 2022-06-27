@@ -11,6 +11,22 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 
 
 ## Projects
+### Tactile and Video Prediction (Willow Mandil)
+* [SPOTS](https://github.com/imanlab/object_pushing_SPOTS_NIPS)
+* [SPOTS dataset](https://github.com/imanlab/object_pushing_MarkedFrictionDataset)
+
+### Proactive Slip control
+* [PSC](https://github.com/imanlab/proactive_slip_control)
+
+
+### RL for slip control (David )
+* [RL Slip](https://github.com/imanlab/rl-slipcontrol)
+
+
+
+### D-MP Navigation 
+* [D-MP navigate](https://github.com/imanlab/promp_navigation)
+
 ### Active Perception (Mattia Colombo)
 * [Active Perception](https://github.com/imanlab/active_perception_mc)
 
