@@ -20,7 +20,9 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 
 
 ### RL for slip control (David )
+* [Xela Sensor](https://github.com/imanlab/Xela-sensor)
 * [RL Slip](https://github.com/imanlab/rl-slipcontrol)
+
 
 
 
