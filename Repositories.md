@@ -82,5 +82,5 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Data collection for strawberry](https://github.com/imanlab/berry_datacollection)
 
 ### IML logistics
-* Franka ROS interface for Kinesthatic data collection [DC(https://github.com/imanlab/pde_video_predict)
+* Franka ROS interface for Kinesthatic data collection [FDC](https://github.com/imanlab/pde_video_predict)
 
