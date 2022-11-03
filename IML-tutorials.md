@@ -8,3 +8,7 @@
 contains a series of examples and tutorial materials to walk you through the basics and some advanced concepts and gives you hands-on experience with Deep Learning. 
 
 * (Private) Deep learning tutorial with PyTorch  [Repository](https://github.com/imanlab/tutorial_dl_pytorch)
+
+
+## Online tutorials
+* Transformers and Attention [CS480/680 Lecture 19: Attention and Transformer Networks](https://www.youtube.com/watch?v=OyFJWRnt_AY)
