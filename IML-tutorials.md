@@ -12,3 +12,4 @@ contains a series of examples and tutorial materials to walk you through the bas
 
 ## Online tutorials
 * Transformers and Attention [CS480/680 Lecture 19: Attention and Transformer Networks](https://www.youtube.com/watch?v=OyFJWRnt_AY)
+* Machine learning by (Pascal Poupart)[https://www.youtube.com/channel/UC7ZVvEo7-B7lA6LY2MVX72A/playlists]. This includes NN, RL.   
