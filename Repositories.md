@@ -15,6 +15,9 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [SPOTS](https://github.com/imanlab/object_pushing_SPOTS_NIPS)
 * [SPOTS dataset](https://github.com/imanlab/object_pushing_MarkedFrictionDataset)
 
+### Video Prediction
+* Video Prediction via PDE NN [VPN](https://github.com/imanlab/pde_video_predict) 
+
 ### Proactive Slip control
 * [PSC](https://github.com/imanlab/proactive_slip_control)
 
@@ -65,7 +68,7 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Paper]()
 
 
-## House Keeping
+## HouseKeeping
 ### IML website
 * [IML website](https://github.com/imanlab/imanlab.github.io)
 
@@ -78,5 +81,6 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 ### Data collection 
 * [Data collection for strawberry](https://github.com/imanlab/berry_datacollection)
 
-## IML private repositories
+### IML logistics
+* Franka ROS interface for Kinesthatic data collection [DC(https://github.com/imanlab/pde_video_predict)
 
