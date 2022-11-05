@@ -14,5 +14,6 @@ contains a series of examples and tutorial materials to walk you through the bas
 ### Transformers
 * Transformers and Attention [CS480/680 Lecture 19: Attention and Transformer Networks](https://www.youtube.com/watch?v=OyFJWRnt_AY)
 * Sample Code for Transformers [Tutorial-Codecamp](https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial6/Transformers_and_MHAttention.html)
+* Transformer online coding [YouTube Video](https://www.youtube.com/watch?v=U0s0f995w14)
 ### RL 
 * [Machine learning by Pascal Poupart](https://www.youtube.com/channel/UC7ZVvEo7-B7lA6LY2MVX72A/playlists). This includes NN, RL.   
