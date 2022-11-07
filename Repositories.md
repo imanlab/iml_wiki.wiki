@@ -79,6 +79,7 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Camera Calibration](https://github.com/imanlab/iml_CamCAlibration)
 
 ### Data collection 
+* [Kinesthatic data collection with Franka arm](https://github.com/imanlab/Franka_datacollection_pipeline)
 * [Data collection for strawberry](https://github.com/imanlab/berry_datacollection)
 
 ### IML logistics
