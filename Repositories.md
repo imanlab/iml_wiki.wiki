@@ -87,5 +87,8 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * Strawberry data annotation (Riseholme strawberries data collected by Shefali, Maninder and Saira --Agri-food tech MSc students fall 2022, annotated by Agri-Robotics students). [SDS](https://github.com/imanlab/data_annotation)
 * [DL basic tutorial](https://github.com/imanlab/iml_dl_tutorial)
 * [Tutorial DL pytourch](https://github.com/imanlab/tutorial_dl_pytorch)
+* [Past Theses by IML people](https://github.com/imanlab/thesis) 
+* [Franka Data Collection Pipeline](https://github.com/imanlab/franka_datacollection_pipeline)
+* []
 
 
