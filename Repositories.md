@@ -67,6 +67,11 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Thesis]()
 * [Paper]()
 
+### Francesco Castelli (M.Sc. Politecnico di Milano -- Thesis)
+* [DeepProMPs: strawberry rtp with Autoencoder](https://github.com/imanlab/DeepProMPs_strawberry_rtp)
+* [DeepProMPs: strawberry rtp with cycleGAN](https://github.com/imanlab/cycleGAN_image2promp)
+* [Tutorial on data collection for strawberry rtp](https://github.com/imanlab/Franka_datacollection_pipeline)
+* [Thesis](https://www.overleaf.com/project/63dfca18553dd07ebf0030e9)
 
 ## HouseKeeping
 ### IML website
