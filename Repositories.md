@@ -63,8 +63,8 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Paper]()
 
 ### Giorgio Bonvicini (M.Sc. Politecnico di Milano -- Thesis)
-* [Deep MP and Control]()
-* [Thesis]()
+* [Deep MP and Control](https://github.com/imanlab/artemis_franka_ros)
+* [Thesis](https://github.com/imanlab/thesis)
 * [Paper]()
 
 ### Francesco Castelli (M.Sc. Politecnico di Milano -- Thesis)
