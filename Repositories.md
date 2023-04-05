@@ -73,6 +73,12 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Tutorial on data collection for strawberry rtp](https://github.com/imanlab/Franka_datacollection_pipeline)
 * [Thesis](https://www.overleaf.com/project/63dfca18553dd07ebf0030e9)
 
+### Chiara Bigi (M.Sc. Politecnico di Milano -- Thesis)
+* [Deep movement planning](https://github.com/imanlab/Deep_movement_planning)
+* [Strawberry Picking Scheduling](https://github.com/imanlab/sps)
+* [Picking scheduling and Success prediction datasets](https://github.com/imanlab/pickingScheduling_successPredict)
+* [Thesis]()
+
 ## HouseKeeping
 ### IML website
 * [IML website](https://github.com/imanlab/imanlab.github.io)
