@@ -84,8 +84,8 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Image-based Tactile Prediction](to be added)
 * [Haptic Finger](https://github.com/imanlab/Haptic-Finger)
 * [Video and Tactile Prediction with Haptic Finger](https://github.com/imanlab/Tactile-Enabled-Strawberry-Picking)
-* [Data collection for pushing tasks in 2D and 3D](to added)
-* [Thesis](to added)
+* [Data collection for pushing tasks in 2D and 3D](to be added)
+* [Thesis](to be added)
 
 ## HouseKeeping
 ### IML website
