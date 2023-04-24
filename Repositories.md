@@ -79,6 +79,14 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Picking scheduling and Success prediction datasets](https://github.com/imanlab/pickingScheduling_successPredict)
 * [Thesis]()
 
+### Gabriele Gandolfi (M.Sc. Politecnico di Milano -- Thesis)
+* [PyTorch Tutorial](https://github.com/imanlab/tutorial_dl_pytorch)
+* [Image-based Tactile Prediction](to be added)
+* [Haptic Finger](https://github.com/imanlab/Haptic-Finger)
+* [Video and Tactile Prediction with Haptic Finger](https://github.com/imanlab/Tactile-Enabled-Strawberry-Picking)
+* [Data collection for pushing tasks in 2D and 3D](to added)
+* [Thesis](to added)
+
 ## HouseKeeping
 ### IML website
 * [IML website](https://github.com/imanlab/imanlab.github.io)
