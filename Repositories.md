@@ -110,4 +110,16 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Franka Data Collection Pipeline](https://github.com/imanlab/franka_datacollection_pipeline)
 * []
 
+### Simulations 
+* [Pybulet simulation of the tactile dataset @Grzegorr](https://github.com/imanlab/EGT)
+* [Xela Sensor PyBullet simulation](https://github.com/imanlab/Xela-sensor)
+* [UPH Simulation](https://github.com/imanlab/franka_uph_sim_ros)
+* [Deep ProMP Simulation: Strawberry Picking](https://github.com/imanlab/dpromp_sim)
 
+### Datasets
+* [Strawberry picking point localisation ripeness and weight estimation](https://github.com/imanlab/strawberry-pp-w-r-dataset)
+* [Forward model: Tactile Prediction dataset](https://github.com/imanlab/action_conditioned_tactile_prediction)
+* [Needle Insertion Dataset](https://github.com/imanlab/d-lfd)
+* [Slip Control Dataset](https://github.com/imanlab/proactive-slip-control)
+* [SPOTS video-tactile prediction dataset](https://github.com/imanlab/SPOTS_IML)
+* [Breat Phantom Palpation Dataset](https://github.com/imanlab/deep_movement_primitives)
