@@ -123,3 +123,10 @@ IML promotes open collaboration. Our concepts encourage collaboration and open i
 * [Slip Control Dataset](https://github.com/imanlab/proactive-slip-control)
 * [SPOTS video-tactile prediction dataset](https://github.com/imanlab/SPOTS_IML)
 * [Breat Phantom Palpation Dataset](https://github.com/imanlab/deep_movement_primitives)
+
+
+#### Tactile sensing research 
+* [Haptic Finger Master Repo](https://github.com/imanlab/haptic-finger_master)
+* [Inverted Pendulum](https://github.com/imanlab/inv_pendulum)
+* [Curvature Sensing](https://github.com/imanlab/curvature-sensing)
+* [Inverted Pendulum]()
