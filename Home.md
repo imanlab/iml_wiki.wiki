@@ -2,6 +2,8 @@
 
 Intelligent Manipulation Lab (IML) resides at the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
+## AI Best practice -- implemntation
+
 ## IML members
 
 A list of all IML team members can be found [here](https://github.com/imanlab/iml_wiki/wiki/IML-Team).
