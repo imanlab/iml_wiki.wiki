@@ -8,19 +8,18 @@ Weights&Biases (W&B)
 
 Initialise W&B with
 
-`wandb.init(`
-    `project="project_name",`
-    `config=config`
-`)`
-
+`wandb.init(
+    project="example-project",
+    config=config
+)`
 
 Track important metrics
 
-`wandb.log({`
-    `"train_loss": train_loss,`
-    `"val_loss": val_loss,`
-    `"accuracy": accuracy`
-`})`
+`wandb.log({
+    "train_loss": train_loss,
+    "val_loss": val_loss,
+    "accuracy": accuracy
+})`
 
 ## IML members
 
