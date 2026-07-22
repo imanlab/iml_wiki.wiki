@@ -2,7 +2,25 @@
 
 Intelligent Manipulation Lab (IML) resides at the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
-## AI Best practice -- implementation
+## AI Best practice -- implementation (Still being edited)
+
+Weights&Biases (W&B)
+
+Initialise W&B with
+
+`wandb.init(`
+    `project="project_name",`
+    `config=config`
+`)`
+
+
+Track important metrics
+
+`wandb.log({`
+    `"train_loss": train_loss,`
+    `"val_loss": val_loss,`
+    `"accuracy": accuracy`
+`})`
 
 ## IML members
 
