@@ -8,10 +8,12 @@ Weights&Biases (W&B)
 
 Initialise W&B with
 
-`wandb.init(
+`
+wandb.init(
     project="example-project",
     config=config
-)`
+)
+`
 
 Track important metrics
 
