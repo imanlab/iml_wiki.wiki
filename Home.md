@@ -2,269 +2,45 @@
 
 Intelligent Manipulation Lab (IML) resides at the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
-````markdown
-# AI Research Best Practices
+# AI Best Practice: Experiment Management and Reproducible Training
 
-This page outlines recommended practices for developing, training, and sharing machine learning experiments. The aim is to improve reproducibility, collaboration, and experiment management.
+Modern AI research projects require more than just implementing a model. Good practice involves making experiments reproducible, trackable, and easy for others to understand and continue.
+
+This project uses:
+
+- **Weights & Biases (W&B)** for experiment tracking
+- **YAML configuration files** for managing hyperparameters
+- **Structured Python scripts** for repeatable workflows
+- **SLURM scripts** for reproducible HPC execution
 
 ---
 
-# Experiment Tracking with Weights & Biases (W&B)
+## Experiment Tracking with Weights & Biases (W&B)
 
-Machine learning experiments should use **Weights & Biases (W&B)** to track results and compare experiments.
+Weights & Biases provides a central dashboard for monitoring experiments.
 
-W&B can record:
+Instead of relying only on terminal output, training runs are automatically logged with:
 
 - Training and validation losses
-- Evaluation metrics
+- Model-specific metrics
 - Hyperparameters
-- Model checkpoints
-- Experiment configurations
+- Evaluation results
+- Model checkpoints/artifacts
 
 Example:
 
 ```python
+import wandb
+
 wandb.init(
-    project="example-project",
-    config={
-        "learning_rate": 1e-3,
-        "batch_size": 128,
-        "epochs": 100
-    }
+    project="latent-gru-world-model",
+    config=config
 )
 
 wandb.log({
     "train_loss": train_loss,
     "val_loss": val_loss
 })
-````
-
-Model checkpoints should be saved as W&B artifacts where possible to allow previous experiments to be recovered.
-
----
-
-# Configuration Management with YAML
-
-Experiment settings should be stored separately from code using YAML configuration files.
-
-Example:
-
-```
-configs/
-└── train_config.yaml
-```
-
-Example:
-
-```yaml
-training:
-  batch_size: 128
-  epochs: 100
-  learning_rate: 0.001
-
-model:
-  latent_dim: 32
-  hidden_dim: 128
-```
-
-Benefits:
-
-* Easier experiment comparison
-* Reduced code modification between runs
-* Improved reproducibility
-
----
-
-# Project Structure
-
-A consistent repository structure makes projects easier to understand and maintain.
-
-Example:
-
-```
-project/
-
-├── configs/
-├── scripts/
-├── models/
-├── datasets/
-├── results/
-├── logs/
-├── slurm/
-├── requirements.txt
-└── README.md
-```
-
-Recommended usage:
-
-* `configs/` → Experiment parameters
-* `scripts/` → Training, evaluation, and preprocessing
-* `models/` → Saved checkpoints
-* `slurm/` → HPC job scripts
-* `requirements.txt` → Dependencies
-
----
-
-# Dependency Management
-
-Projects should include a dependency file:
-
-```
-requirements.txt
-```
-
-Example:
-
-```
-torch
-numpy
-wandb
-pyyaml
-tqdm
-```
-
-This allows collaborators to recreate the environment:
-
-```bash
-pip install -r requirements.txt
-```
-
-For larger projects, Conda environment files can also be used.
-
----
-
-# HPC Training with SLURM
-
-Large experiments should be executed through a workload manager such as SLURM.
-
-Example submission:
-
-```bash
-sbatch train_gpu.sh
-```
-
-Example workflow:
-
-```
-Dataset Preparation
-        ↓
-Training
-        ↓
-Evaluation
-        ↓
-Results Logging
-```
-
-Benefits:
-
-* Correct GPU allocation
-* Reproducible compute environment
-* Automated experiment execution
-
----
-
-# Automated Pipelines
-
-Multi-stage experiments should use scripts to automate the workflow.
-
-Example:
-
-```bash
-run_experiment.sh
-```
-
-which executes:
-
-```bash
-python scripts/build_dataset.py
-python scripts/train.py
-python scripts/evaluate.py
-```
-
-This reduces manual errors and ensures experiments are run consistently.
-
----
-
-# Version Control with Git
-
-All research code should be version controlled.
-
-Commit:
-
-* Source code
-* Configuration files
-* Documentation
-* Training scripts
-
-Avoid committing:
-
-* Large datasets
-* Generated logs
-* Model checkpoints
-
-Example `.gitignore`:
-
-```
-datasets/
-models/
-logs/
-wandb/
-*.pt
-*.pth
-```
-
-Use descriptive commits:
-
-Good:
-
-```
-Add W&B experiment tracking
-```
-
-```
-Implement evaluation pipeline
-```
-
-Avoid:
-
-```
-update files
-```
-
----
-
-# Recommended Research Workflow
-
-```
-Create Environment
-        ↓
-Install Dependencies
-        ↓
-Prepare Dataset
-        ↓
-Configure Experiment (YAML)
-        ↓
-Run Training (Local/HPC)
-        ↓
-Track Results (W&B)
-        ↓
-Evaluate Model
-        ↓
-Save Results
-        ↓
-Commit Changes
-```
-
-Following these practices improves:
-
-* Reproducibility
-* Collaboration
-* Experiment organisation
-* Research quality
-
-```
-```
-
 
 ## IML members
 
