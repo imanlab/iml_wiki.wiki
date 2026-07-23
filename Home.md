@@ -2,30 +2,38 @@
 
 Intelligent Manipulation Lab (IML) resides at the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
-# AI Best Practice: Experiment Management and Reproducible Training
 
-Modern AI research projects require more than just implementing a model. Good practice involves making experiments reproducible, trackable, and easy for others to understand.
+# AI Best Practices
 
-This project uses:
+This page summarises recommended practices for developing, training, and evaluating AI models within IML projects.
 
-- **Weights & Biases (W&B)** for experiment tracking
-- **YAML configuration files** for managing hyperparameters
-- **Structured Python scripts** for repeatable workflows
-- **SLURM scripts** for reproducible HPC execution
+Good AI research practice involves making experiments:
+
+- Reproducible
+- Trackable
+- Easy to compare
+- Easy for other researchers to continue
+
+The following tools and practices are recommended:
+
+- Weights & Biases (W&B) for experiment tracking
+- YAML configuration files for experiment settings
+- Structured project organisation
+- SLURM scripts for HPC training
 
 ---
 
-## Experiment Tracking with Weights & Biases (W&B)
+# Experiment Tracking with Weights & Biases (W&B)
 
-Weights & Biases provides a central dashboard for monitoring experiments.
+Weights & Biases (W&B) provides a platform for monitoring and comparing AI experiments.
 
-Instead of relying only on terminal output, training runs are automatically logged with:
+Instead of relying only on terminal logs, experiments should record:
 
 - Training and validation losses
-- Model metrics
+- Evaluation metrics
 - Hyperparameters
-- Evaluation results
-- Model checkpoints/artifacts
+- Model checkpoints
+- Experiment notes
 
 Example:
 
@@ -33,7 +41,7 @@ Example:
 import wandb
 
 wandb.init(
-    project="latent-gru-world-model",
+    project="project-name",
     config=config
 )
 
@@ -45,19 +53,16 @@ wandb.log({
 
 Benefits:
 
-- Compare multiple experiments
-- Track improvements over time
-- Identify failed runs
+- Compare different experiments
+- Track model improvements
 - Share results with collaborators
-- Maintain a history of model development
+- Maintain a history of experiments
 
 ---
 
-## Configuration Management with YAML
+# Configuration Management with YAML
 
-Hyperparameters should not be hard-coded throughout the codebase.
-
-Instead, store experiment settings in configuration files:
+Experiment parameters should be stored separately from code using YAML configuration files.
 
 Example:
 
@@ -65,11 +70,10 @@ Example:
 batch_size: 128
 epochs: 500
 learning_rate: 0.001
-latent_dim: 32
-hidden_dim: 128
+model_dimension: 128
 ```
 
-Python scripts then load the configuration:
+The training script can then load these settings:
 
 ```python
 import yaml
@@ -80,28 +84,17 @@ with open("configs/train_config.yaml") as f:
 
 Benefits:
 
-- Easier experiment changes
-- Improved reproducibility
-- Clear documentation of model settings
-- Prevents accidental differences between runs
+- Avoids changing code for every experiment
+- Makes experiments easier to reproduce
+- Provides a record of model settings
 
 ---
 
-## Structured Training Pipeline
+# Project Structure
 
-AI projects should separate different stages of development:
+AI projects should separate code, configuration, experiments, and generated outputs.
 
-```
-Dataset Preparation
-        ↓
-Training
-        ↓
-Evaluation
-        ↓
-Analysis
-```
-
-Example project structure:
+Recommended structure:
 
 ```
 project/
@@ -110,25 +103,27 @@ project/
 │   └── train_config.yaml
 │
 ├── scripts/
-│   ├── build_dataset.py
 │   ├── train.py
-│   └── evaluate.py
+│   ├── evaluate.py
+│   └── preprocess.py
 │
 ├── slurm/
 │   └── train_gpu.sh
 │
+├── results/
+├── models/
 └── README.md
 ```
 
-This makes workflows easier to understand, reproduce, and maintain.
+Generated files such as datasets, model checkpoints, logs, and experiment outputs should generally not be committed to GitHub.
 
 ---
 
-## HPC Training with SLURM
+# HPC Training with SLURM
 
-For large experiments, training should be executed through job scheduling systems rather than manually running processes.
+For large-scale experiments, training should be submitted through SLURM rather than run directly on login nodes.
 
-Example SLURM script:
+Example:
 
 ```bash
 #!/bin/bash
@@ -136,33 +131,47 @@ Example SLURM script:
 #SBATCH --time=24:00:00
 
 module load Anaconda3
-conda activate latentgru
+conda activate environment-name
 
 python scripts/train.py
 ```
 
 Benefits:
 
-- Automatic resource allocation
-- Reproducible GPU configuration
-- Ability to run long experiments remotely
-- Better use of shared computing resources
+- Correct allocation of GPU resources
+- Reproducible training environments
+- Ability to run long experiments
+- Better use of shared HPC resources
 
 ---
 
-## General AI Research Best Practices
+# Recommended Workflow
 
-Recommended practices:
+A typical AI research workflow:
 
-- Track every experiment
-- Save configurations with results
-- Keep datasets and generated files separate from source code
-- Use version control (Git)
-- Document dependencies and environments
-- Automate repetitive workflows
-- Make experiments reproducible for collaborators
+```
+Data Preparation
+        ↓
+Configuration Setup
+        ↓
+Training
+        ↓
+Evaluation
+        ↓
+Experiment Tracking
+        ↓
+Analysis
+```
 
-Following these practices improves reliability, collaboration, and the ability to build upon previous research.
+Before starting a new experiment:
+
+- Create or update the configuration file
+- Record changes in Git
+- Track results with W&B
+- Save important metrics and checkpoints
+
+These practices improve collaboration, reproducibility, and the ability to build upon previous research.
+
 
 
 ## IML members
