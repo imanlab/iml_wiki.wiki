@@ -2,26 +2,269 @@
 
 Intelligent Manipulation Lab (IML) resides at the University of Lincoln, UK since 2018. You can check the webpage of IML at [intmanlab.com](https://intmanlab.com)
 
-## AI Best practice -- implementation (Still being edited)
+````markdown
+# AI Research Best Practices
 
-Weights&Biases (W&B)
+This page outlines recommended practices for developing, training, and sharing machine learning experiments. The aim is to improve reproducibility, collaboration, and experiment management.
 
-Initialise W&B with
+---
 
-`
+# Experiment Tracking with Weights & Biases (W&B)
+
+Machine learning experiments should use **Weights & Biases (W&B)** to track results and compare experiments.
+
+W&B can record:
+
+- Training and validation losses
+- Evaluation metrics
+- Hyperparameters
+- Model checkpoints
+- Experiment configurations
+
+Example:
+
+```python
 wandb.init(
     project="example-project",
-    config=config
+    config={
+        "learning_rate": 1e-3,
+        "batch_size": 128,
+        "epochs": 100
+    }
 )
-`
 
-Track important metrics
-
-`wandb.log({
+wandb.log({
     "train_loss": train_loss,
-    "val_loss": val_loss,
-    "accuracy": accuracy
-})`
+    "val_loss": val_loss
+})
+````
+
+Model checkpoints should be saved as W&B artifacts where possible to allow previous experiments to be recovered.
+
+---
+
+# Configuration Management with YAML
+
+Experiment settings should be stored separately from code using YAML configuration files.
+
+Example:
+
+```
+configs/
+└── train_config.yaml
+```
+
+Example:
+
+```yaml
+training:
+  batch_size: 128
+  epochs: 100
+  learning_rate: 0.001
+
+model:
+  latent_dim: 32
+  hidden_dim: 128
+```
+
+Benefits:
+
+* Easier experiment comparison
+* Reduced code modification between runs
+* Improved reproducibility
+
+---
+
+# Project Structure
+
+A consistent repository structure makes projects easier to understand and maintain.
+
+Example:
+
+```
+project/
+
+├── configs/
+├── scripts/
+├── models/
+├── datasets/
+├── results/
+├── logs/
+├── slurm/
+├── requirements.txt
+└── README.md
+```
+
+Recommended usage:
+
+* `configs/` → Experiment parameters
+* `scripts/` → Training, evaluation, and preprocessing
+* `models/` → Saved checkpoints
+* `slurm/` → HPC job scripts
+* `requirements.txt` → Dependencies
+
+---
+
+# Dependency Management
+
+Projects should include a dependency file:
+
+```
+requirements.txt
+```
+
+Example:
+
+```
+torch
+numpy
+wandb
+pyyaml
+tqdm
+```
+
+This allows collaborators to recreate the environment:
+
+```bash
+pip install -r requirements.txt
+```
+
+For larger projects, Conda environment files can also be used.
+
+---
+
+# HPC Training with SLURM
+
+Large experiments should be executed through a workload manager such as SLURM.
+
+Example submission:
+
+```bash
+sbatch train_gpu.sh
+```
+
+Example workflow:
+
+```
+Dataset Preparation
+        ↓
+Training
+        ↓
+Evaluation
+        ↓
+Results Logging
+```
+
+Benefits:
+
+* Correct GPU allocation
+* Reproducible compute environment
+* Automated experiment execution
+
+---
+
+# Automated Pipelines
+
+Multi-stage experiments should use scripts to automate the workflow.
+
+Example:
+
+```bash
+run_experiment.sh
+```
+
+which executes:
+
+```bash
+python scripts/build_dataset.py
+python scripts/train.py
+python scripts/evaluate.py
+```
+
+This reduces manual errors and ensures experiments are run consistently.
+
+---
+
+# Version Control with Git
+
+All research code should be version controlled.
+
+Commit:
+
+* Source code
+* Configuration files
+* Documentation
+* Training scripts
+
+Avoid committing:
+
+* Large datasets
+* Generated logs
+* Model checkpoints
+
+Example `.gitignore`:
+
+```
+datasets/
+models/
+logs/
+wandb/
+*.pt
+*.pth
+```
+
+Use descriptive commits:
+
+Good:
+
+```
+Add W&B experiment tracking
+```
+
+```
+Implement evaluation pipeline
+```
+
+Avoid:
+
+```
+update files
+```
+
+---
+
+# Recommended Research Workflow
+
+```
+Create Environment
+        ↓
+Install Dependencies
+        ↓
+Prepare Dataset
+        ↓
+Configure Experiment (YAML)
+        ↓
+Run Training (Local/HPC)
+        ↓
+Track Results (W&B)
+        ↓
+Evaluate Model
+        ↓
+Save Results
+        ↓
+Commit Changes
+```
+
+Following these practices improves:
+
+* Reproducibility
+* Collaboration
+* Experiment organisation
+* Research quality
+
+```
+```
+
 
 ## IML members
 
