@@ -14,7 +14,7 @@ Good AI research practice involves making experiments:
 - Easy to compare
 - Easy for other researchers to continue
 
-The following tools and practices are recommended:
+Recommended tools and practices:
 
 - Weights & Biases (W&B) for experiment tracking
 - YAML configuration files for experiment settings
@@ -35,28 +35,62 @@ Instead of relying only on terminal logs, experiments should record:
 - Model checkpoints
 - Experiment notes
 
-Example:
+---
+
+## Setting up W&B
+
+Install W&B:
+
+```bash
+pip install wandb
+```
+
+Login using your account:
+
+```bash
+wandb login
+```
+
+This will open a browser window where you authenticate with your W&B account.
+
+After login, experiments will automatically sync to your W&B dashboard.
+
+---
+
+## Integrating W&B into Existing Training Scripts
+
+Import W&B:
 
 ```python
 import wandb
+```
 
+Initialise a run before training:
+
+```python
 wandb.init(
     project="project-name",
     config=config
 )
+```
 
+Log metrics during training:
+
+```python
 wandb.log({
     "train_loss": train_loss,
-    "val_loss": val_loss
+    "val_loss": val_loss,
+    "epoch": epoch
 })
 ```
 
-Benefits:
+At the end of training, save important files:
 
-- Compare different experiments
-- Track model improvements
-- Share results with collaborators
-- Maintain a history of experiments
+```python
+wandb.save("models/model.pt")
+```
+
+This allows experiments to be compared directly through the W&B dashboard.
 
 ---
 
@@ -64,16 +98,39 @@ Benefits:
 
 Experiment parameters should be stored separately from code using YAML configuration files.
 
+Instead of:
+
+```python
+learning_rate = 0.001
+batch_size = 128
+epochs = 500
+```
+
+store parameters in a configuration file.
+
 Example:
 
 ```yaml
+# configs/train_config.yaml
+
+learning_rate: 0.001
 batch_size: 128
 epochs: 500
-learning_rate: 0.001
-model_dimension: 128
+hidden_dim: 128
+latent_dim: 32
 ```
 
-The training script can then load these settings:
+---
+
+## Integrating YAML into Existing Python Scripts
+
+Install PyYAML:
+
+```bash
+pip install pyyaml
+```
+
+Load the configuration file:
 
 ```python
 import yaml
@@ -82,11 +139,38 @@ with open("configs/train_config.yaml") as f:
     config = yaml.safe_load(f)
 ```
 
-Benefits:
+Replace hard-coded parameters:
 
-- Avoids changing code for every experiment
-- Makes experiments easier to reproduce
-- Provides a record of model settings
+Before:
+
+```python
+batch_size = 128
+epochs = 500
+
+model = Model(hidden_dim=128)
+```
+
+After:
+
+```python
+batch_size = config["batch_size"]
+epochs = config["epochs"]
+
+model = Model(
+    hidden_dim=config["hidden_dim"]
+)
+```
+
+The same configuration can also be passed to W&B:
+
+```python
+wandb.init(
+    project="project-name",
+    config=config
+)
+```
+
+This ensures that every W&B experiment records the exact parameters used.
 
 ---
 
@@ -156,9 +240,9 @@ Configuration Setup
         ↓
 Training
         ↓
-Evaluation
+Experiment Tracking (W&B)
         ↓
-Experiment Tracking
+Evaluation
         ↓
 Analysis
 ```
